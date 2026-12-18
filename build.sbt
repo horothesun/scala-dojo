@@ -10,7 +10,7 @@ val betterMonadicForVersion = "0.3.1"
 
 val fs2Version = "3.16.0"
 
-val munitVersion = "1.3.6"
+val munitVersion = "1.3.7"
 
 val munitScalacheckVersion = "1.3.1"
 
